@@ -5,7 +5,7 @@ export const DEFAULT_DESCRIPTION = "Read Shayne McGregor's latest writing.";
 export const STATIC_SITE_TITLE = "Notes from Shayne";
 export const STATIC_SITE_DESCRIPTION = "Occasional notes on engineering, systems, and the ideas behind the work.";
 export const STATIC_SHARE_PREVIEW_IMAGE_PATH = "share/notes-from-shayne.png";
-export const STATIC_SHARE_PREVIEW_ROUTES = ["/", "/blog", "/resources", "/contact", "/resume", "/privacy", "/case-studies"];
+export const STATIC_SHARE_PREVIEW_ROUTES = ["/", "/blog", "/resources", "/contact", "/privacy", "/case-studies"];
 export const SHARE_PREVIEW_IMAGE_WIDTH = 1200;
 export const SHARE_PREVIEW_IMAGE_HEIGHT = 630;
 
